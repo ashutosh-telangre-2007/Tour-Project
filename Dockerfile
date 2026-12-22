@@ -1,5 +1,10 @@
-FROM
+FROM php:8.3-apache
 
-WORKDIR 
+WORKDIR /var/www/html
+
+COPY . . 
+
+
+EXPOSE 80
 
 
